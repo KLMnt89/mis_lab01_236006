@@ -1,17 +1,16 @@
 # mis_lab01_236006
 
-A new Flutter project.
+Flutter exam schedule app: a chronologically sorted list of exams with past and upcoming states, a badge showing the total count, and a detail screen with the time remaining until each exam.
 
-## Getting Started
+## Screenshots
 
-This project is a starting point for a Flutter application.
+<p align="center">
+  <img src="screenshots/list_top.png" width="230">
+  <img src="screenshots/list_bottom.png" width="230">
+</p>
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<p align="center">
+  <img src="screenshots/details_past.png" width="230">
+  <img src="screenshots/details_upcoming.png" width="230">
+  <img src="screenshots/details_upcoming_2.png" width="230">
+</p>
